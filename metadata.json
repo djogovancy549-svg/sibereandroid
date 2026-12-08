@@ -1,0 +1,6 @@
+{
+  "name": "E-Retribusi",
+  "description": "Aplikasi pembayaran retribusi pelayanan persampahan Dinas PUPR Kab. Nagekeo (SIBERES-PAY).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
